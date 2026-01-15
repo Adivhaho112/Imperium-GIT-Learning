@@ -1,0 +1,31 @@
+@{
+    ViewData["Title"] = "Imperium AI Chat";
+}
+<link href="~/Styles/AIInterfaceStyle.css" rel="stylesheet" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <div class="InnerContainer"; >
+        <h3 class="header">Imperium AI Chat</h3>
+        <div class="card p-3 shadow-sm">
+                <textarea id="prompt" class="form-control" rows="3" placeholder="Type your question..."></textarea>
+                <div class="text-end mt-2">
+                    <button id="sendBtn" class="btn btn-primary">
+                        <i class="bi bi-send"></i> Ask AI
+                    </button>
+                </div>
+            </div>
+            <div id="responseBox" class="mt-4" style="display:none;">
+
+     </div>
+    </div>
+</body>
+</html>
+
+@section Scripts {
+    <script src="~/Javascript/AIInterfaceScript.js"></script>
+}
